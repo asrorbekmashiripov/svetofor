@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+          .svetofor{
+    width: 150px;
+    height: 450px;
+    background-color: black;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.red{
+    width: 120px;
+    height: 120px;
+    background-color: white;
+    border-radius: 50%;
+    animation-name: qizil;
+    animation-duration: 2s;
+}
+.yellow{
+    width: 120px;
+    height: 120px;
+    background-color: white;
+    border-radius: 50%;
+    animation-name: sariq;
+    animation-duration: 2s;
+    animation-delay: 2s;
+}
+.green{
+    width: 120px;
+    height: 120px;
+    background-color: white;
+    border-radius: 50%;
+     animation-name: yashil;
+    animation-duration: 2s;
+    animation-delay: 4s;
+    animation-fill-mode: forwards;
+}
+
+.car{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTApYYHodE6DTkchc8nUhD3bTfSuLCTmjBVYvyYIh1rLQ&s=10);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 100px;
+    width: 500px;
+    height: 150px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    animation-name: mashin;
+    animation-duration: 3s;
+    animation-delay: 6s;
+    animation-fill-mode: forwards;
+    animation-timing-function: ease-in;
+    position: relative;
+}
+
+.car .wheel img{
+    width: 90px;
+    height: 90px;
+    animation-name: gildirak;
+    animation-duration: 3s;
+    animation-delay: 6s;
+    animation-timing-function: ease-in;
+}
+.car .orqa{
+    position: absolute;
+    left: 40px;
+    bottom: -25%;
+}
+.car .oldi{
+    position: absolute;
+    right: 60px;
+    bottom: -25%;
+}
+
+@keyframes qizil {
+    0%{
+        background-color: white;
+    }
+    50%{
+        background-color: red;
+    }
+    100%{
+        background-color: white;
+    }
+}
+@keyframes sariq {
+    0%{
+        background-color: white;
+    }
+    50%{
+        background-color: yellow;
+    }
+    100%{
+        background-color: white;
+    }
+}
+@keyframes yashil {
+    0%{
+        background-color: white;
+    }
+    100%{
+        background-color: green;
+    }
+}
+
+@keyframes mashin {
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(1800px);
+    }
+}
+
+@keyframes gildirak {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(720deg);
+    }
+}
+    </style>
+</head>
+
+<body>
+    <div class="svetofor">
+        <div class="red"></div>
+        <div class="yellow"></div>
+        <div class="green"></div>
+    </div>
+    <div class="car">
+        <div class="wheel">
+            <img class="orqa" src="https://i.pinimg.com/originals/37/a3/52/37a3527ddff605ec10802826f81c4474.png" alt="">
+        </div>
+        <div class="wheel">
+            <img class="oldi" src="https://i.pinimg.com/originals/37/a3/52/37a3527ddff605ec10802826f81c4474.png" alt="">
+        </div>
+    </div>
+</body>
+
+</html>
+
+
